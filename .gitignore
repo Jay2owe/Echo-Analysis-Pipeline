@@ -12,3 +12,22 @@ target/
 *~
 .DS_Store
 Thumbs.db
+
+# Maven wrapper distribution
+.mvn/wrapper/maven-dist/
+
+# Claude AI context files
+CLAUDE*.md
+.claude/
+
+# Task files
+.task/
+
+# Temporary files
+*.tmp.*
+
+# OS artifacts
+desktop.ini
+
+# Environment files
+.env
