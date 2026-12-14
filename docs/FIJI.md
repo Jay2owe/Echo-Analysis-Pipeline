@@ -2,7 +2,7 @@
 
 Process an Echo microscope acquisition.
 
-[Run in Fiji](#run-in-fiji) | [Read and save results](#read-and-save-results) | [Worked example](#worked-example) | [Automation](#automation)
+[Run in Fiji](#run-in-fiji) | [Read and save results](#read-and-save-results) | [Worked example](#worked-example) | [Automation](#automation) | [Numerical results and CSV](Analysis.md)
 
 ## Install
 
@@ -30,9 +30,21 @@ Inspect Images or Tiles for channel images and merges, ROIs for saved selections
 
 Start with one field and two channels. Compare each channel against the merge and check that the selected region covers the same feature before processing more fields.
 
+### Example output
+
+A 50 by 50 square contains 2500 pixels at intensity 500. The raw sum is 1250000. Acquisition setup and manual region drawing still require the interface.
+
+| Area | Mean | IntDen | RawIntDen |
+| --- | --- | --- | --- |
+| 2500 | 500 | 1250000 | 1250000 |
+
+[Reproduce this table with the practice script](Analysis.md#worked-example).
+
 ## Automation
 
-Open **Plugins > New > Macro** in Fiji. Replace the path with a copy of the acquisition folder. The numbers select the processing stages. Paste the command and choose **Run**.
+[Run a self-contained Groovy example and export measurements](Analysis.md).
+
+Open **Plugins > New > Macro** in Fiji. Replace the path with a copy of the acquisition folder. The numbers select stages. Stay at the computer for setup and region drawing. For unattended measurements of existing regions, use the numerical example above. Paste the command and choose **Run**.
 
 ```java
 run("Echo Analysis Pipeline", "dir=[C:\\path\\to\\data] analyses=0,1,3 verbose quality_report");

@@ -1,6 +1,6 @@
 # Echo Analysis Pipeline
 
-[**Fiji guide**](docs/FIJI.md) - Process an Echo microscope acquisition. [Read results](docs/FIJI.md#read-and-save-results) | [Automation](docs/FIJI.md#automation)
+[**Fiji guide**](docs/FIJI.md) - Process an Echo microscope acquisition. [Read results](docs/FIJI.md#read-and-save-results) | [Automation](docs/FIJI.md#automation) | [Numerical results and CSV](docs/Analysis.md)
 
 An ImageJ/Fiji plugin for automated processing and analysis of [Echo Revolutions](https://discover-echo.com/revolution/) microscope data. Handles multi-channel fluorescence imaging with tile stitching, Z-stack projection, background subtraction, ROI-based measurement, and particle analysis.
 
